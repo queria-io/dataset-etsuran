@@ -1,5 +1,7 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 建設業の許可業者の業種
+title:
+  ja: 建設業の許可業者の業種
+  en: Licensed trades of construction companies
 description: |-
   建設業の許可業者が許可を受けている業種と、一般建設業・特定建設業の区分です。1 行が 1 許可 × 1 業種で、`contractor` と `license_code` で結合できます。
 
