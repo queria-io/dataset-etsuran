@@ -19,27 +19,57 @@ sources:
   - TAKKEN
 columns:
   - name: license_code
-    title: 免許の識別子
-    description: 免許行政庁の 2 桁（00 は国土交通大臣、01〜47 は都道府県コード、51〜64 は北海道の振興局）と免許証番号の 6 桁をつないだ 8 桁。1 免許で 1 つ
+    title:
+      ja: 免許の識別子
+      en: License identifier
+    description:
+      ja: 免許行政庁の 2 桁（00 は国土交通大臣、01〜47 は都道府県コード、51〜64 は北海道の振興局）と免許証番号の 6 桁をつないだ 8 桁。1 免許で 1 つ
+      en: 8 digits joining the 2 digits of the licensing authority (00 is the Minister of Land, Infrastructure, Transport and Tourism, 01 to 47 are prefecture codes, 51 to 64 are Hokkaido subprefectural bureaus) and the 6 digits of the license certificate number. One per license
   - name: license_kind
-    title: 免許の種類
-    description: 大臣（2 つ以上の都道府県に事務所がある）か知事
+    title:
+      ja: 免許の種類
+      en: License type
+    description:
+      ja: 大臣（2 つ以上の都道府県に事務所がある）か知事
+      en: 大臣 (minister, for offices in 2 or more prefectures) or 知事 (governor)
     dimension: categorical
   - name: authority
-    title: 免許行政庁
-    description: 都道府県名。北海道は「北海道(石狩)」のように振興局まで。大臣免許は「各地方整備局等」
+    title:
+      ja: 免許行政庁
+      en: Licensing authority
+    description:
+      ja: 都道府県名。北海道は「北海道(石狩)」のように振興局まで。大臣免許は「各地方整備局等」
+      en: Prefecture name. For Hokkaido, down to the subprefectural bureau, as in "北海道(石狩)". For minister licenses, "各地方整備局等"
     dimension: categorical
   - name: renewal_count
-    title: 更新回数
-    description: 免許証番号の括弧の数字。5 年ごとの更新で 1 つ増える（1996 年 3 月までは 3 年ごと）。営業の長さの目安になる
+    title:
+      ja: 更新回数
+      en: Number of renewals
+    description:
+      ja: 免許証番号の括弧の数字。5 年ごとの更新で 1 つ増える（1996 年 3 月までは 3 年ごと）。営業の長さの目安になる
+      en: Number in parentheses in the license certificate number. It increases by 1 at each renewal every 5 years (every 3 years until March 1996). A guide to the length of time in business
   - name: license_number
-    title: 免許証番号
-    description: 「(17)第000100号」の 6 桁の数字。免許行政庁と組で 1 免許を表す
+    title:
+      ja: 免許証番号
+      en: License certificate number
+    description:
+      ja: 「(17)第000100号」の 6 桁の数字。免許行政庁と組で 1 免許を表す
+      en: The 6 digits in "(17)第000100号". Identifies one license in combination with the licensing authority
   - name: name
-    title: 商号又は名称
+    title:
+      ja: 商号又は名称
+      en: Trade name or name
   - name: office_name
-    title: 事務所名
-    description: 本店・本社・主たる事務所など、検索システムの表記のまま
+    title:
+      ja: 事務所名
+      en: Office name
+    description:
+      ja: 本店・本社・主たる事務所など、検索システムの表記のまま
+      en: Head store, head office, principal office or the like, as written in the search system
   - name: address
-    title: 所在地
-    description: 本店の所在地
+    title:
+      ja: 所在地
+      en: Location
+    description:
+      ja: 本店の所在地
+      en: Location of the head office

@@ -20,17 +20,33 @@ sources:
   - TAKKEN
 columns:
   - name: license_code
-    title: 許可の識別子
-    description: contractor の license_code
+    title:
+      ja: 許可の識別子
+      en: License identifier
+    description:
+      ja: contractor の license_code
+      en: license_code of contractor
   - name: trade_code
-    title: 業種コード
-    description: 1〜29。1 が土木工事業、29 が解体工事業
+    title:
+      ja: 業種コード
+      en: Industry code
+    description:
+      ja: 1〜29。1 が土木工事業、29 が解体工事業
+      en: 1 to 29. 1 is the civil engineering work business and 29 is the demolition work business
     dimension: categorical
   - name: trade
-    title: 業種
-    description: 土木工事業・建築工事業など
+    title:
+      ja: 業種
+      en: Industry
+    description:
+      ja: 土木工事業・建築工事業など
+      en: 土木工事業 (civil engineering work business), 建築工事業 (building work business) etc.
     dimension: categorical
   - name: trade_type
-    title: 一般・特定
-    description: 一般（一般建設業）か特定（特定建設業）。特定は元請として大きな額を下請に出せる許可
+    title:
+      ja: 一般・特定
+      en: General or specified license
+    description:
+      ja: 一般（一般建設業）か特定（特定建設業）。特定は元請として大きな額を下請に出せる許可
+      en: 一般 (general construction business) or 特定 (specified construction business). 特定 is a license that allows subcontracting large amounts as the prime contractor
     dimension: categorical
