@@ -1,5 +1,7 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: 建設業の許可業者
+title:
+  ja: 建設業の許可業者
+  en: Licensed construction companies
 description: |-
   建設業法に基づく建設業の許可を受けている法人の一覧です。国土交通大臣許可と都道府県知事許可の全国分で、1 行が 1 許可です。許可行政庁・許可番号・商号・主たる営業所の所在地を持ちます。
 
