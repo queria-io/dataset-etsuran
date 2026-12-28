@@ -9,14 +9,22 @@ description: |-
   出典：「建設業者・宅建業者等企業情報検索システム」（国土交通省）。Queria が加工したものです。
 image: cover.png
 topics:
-  - 建設業者
-  - 建設業許可
-  - 許可番号
-  - 業種
-  - 宅地建物取引業者
-  - 宅建業者
-  - 免許証番号
-  - 国土交通省
+  ja:
+    - 建設業者
+    - 建設業許可
+    - 許可番号
+    - 業種
+    - 宅地建物取引業者
+    - 宅建業者
+    - 免許証番号
+    - 国土交通省
+  en:
+    - construction companies
+    - construction business licenses
+    - license numbers
+    - construction business types
+    - real estate brokers
+    - Ministry of Land, Infrastructure, Transport and Tourism
 language: ja
 licenses:
   - JP-PDL-1.0
