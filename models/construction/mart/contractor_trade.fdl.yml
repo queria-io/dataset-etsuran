@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: construction.contractor_trade
 title:
   ja: 建設業の許可業者の業種
   en: Licensed trades of construction companies
